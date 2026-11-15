@@ -9,6 +9,8 @@
 dist-*/
 # Dependencies
 node_modules/
+# npm workspaces use only the root package-lock.json.
+/*/package-lock.json
 /dist
 /build
 **/dist/

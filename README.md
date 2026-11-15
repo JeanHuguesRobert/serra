@@ -131,6 +131,8 @@ Think of Serra as a smart plumbing system where:
 
 ## Getting Started
 
+**Reproducible dependency setup:** this is a single npm-workspaces monorepo. Run `npm ci` from the repository root, and build the client with `npm run build --workspace client`. The root `package-lock.json` is authoritative for the `core`, `server`, and `client` workspaces. Stale nested locks are intentionally not tracked; do not run independent per-workspace installs as substitutes for the root lock.
+
 ### Quick Start
 With Serra's AI assistant, you can create dashboards through natural language. Instead of writing code, simply describe what you want:
 
